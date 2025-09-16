@@ -13,12 +13,12 @@ set -euo pipefail
 #   ./deploy.sh
 #
 # Optional env overrides:
-#   PROJECT_ID (default: warehouse-dev-314011)
+#   PROJECT_ID (default: awanmasterpiece)
 #   REGION     (default: asia-southeast2)
 #   SERVICE    (default: csv-cleaner)
 #   REPO       (default: csv-cleaner)
 
-PROJECT_ID=${PROJECT_ID:-warehouse-dev-314011}
+PROJECT_ID=${PROJECT_ID:-awanmasterpiece}
 REGION=${REGION:-asia-southeast2}
 SERVICE=${SERVICE:-csv-cleaner}
 REPO=${REPO:-csv-cleaner}
