@@ -7,7 +7,9 @@
     "test": "jest",
     "test:coverage": "jest --coverage",
     "build": "vite build",
-    "preview": "vite preview --port 5173"
+    "preview": "vite preview --port 5173",
+    "prepare": "bash scripts/install-githooks.sh",
+    "scan:secrets": "bash -lc 'if command -v gitleaks >/dev/null 2>&1; then gitleaks protect --verbose; else echo \"gitleaks not installed. Install: https://github.com/gitleaks/gitleaks\"; fi'"
   },
   "keywords": [],
   "author": "",
