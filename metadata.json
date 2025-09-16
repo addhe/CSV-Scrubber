@@ -1,0 +1,5 @@
+{
+  "name": "AI Employee CSV Cleaner",
+  "description": "An ETL tool that uses Generative AI to clean, structure, and standardize uploaded employee CSV data. Users can upload a messy CSV, have it processed by AI, preview the cleaned data, and download the standardized result.",
+  "requestFramePermissions": []
+}

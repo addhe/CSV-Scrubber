@@ -1,0 +1,35 @@
+{
+  "name": "ai-employee-csv-cleaner",
+  "version": "1.0.0",
+  "description": "An ETL tool that uses Generative AI to clean, structure, and standardize uploaded employee CSV data.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "build": "vite build",
+    "preview": "vite preview --port 5173"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@google/genai": "^1.19.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@jest/globals": "^29.7.0",
+    "@vitejs/plugin-react-swc": "^3.7.1",
+    "@testing-library/jest-dom": "^6.4.5",
+    "@testing-library/react": "^16.0.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/jest": "^29.5.12",
+    "@types/node": "^22.5.5",
+    "@types/react": "^18.3.3",
+    "vite": "^5.4.8",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0",
+    "ts-jest": "^29.1.4",
+    "typescript": "^5.4.5"
+  }
+}

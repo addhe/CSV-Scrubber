@@ -1,0 +1,38 @@
+# Exclude node modules and caches
+node_modules
+npm-debug.log*
+yarn-error.log
+.pnpm-store
+
+# Local env and secrets
+.env
+.env.*
+*.local
+
+# Vite/Build artifacts
+.dist
+/dist
+/.cache
+/.vite
+
+# Tests and coverage
+coverage
+*.spec.*
+*.test.*
+
+# Git and editor files
+.git
+.gitignore
+.gitattributes
+.idea
+.vscode
+.DS_Store
+
+# Docker
+Dockerfile*
+.dockerignore
+
+# OS / misc
+Thumbs.db
+*.swp
+*.swo
